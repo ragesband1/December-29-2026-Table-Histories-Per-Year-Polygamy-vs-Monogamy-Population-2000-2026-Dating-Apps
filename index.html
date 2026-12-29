@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Table Histories Per Year - Polygamy vs Monogamy - Population 2000-2026 - Dating Apps</title>
+<style>*{box-sizing:border-box;font-family:Arial}body{margin:0;background:#0f0f1a;color:#fff}header{background:linear-gradient(90deg,#e11d48,#7c3aed,#0891b2);padding:16px;text-align:center}h1{margin:0;font-size:22px}.wrap{max-width:1000px;margin:auto;padding:14px}.card{background:#1e1e32;border-radius:16px;padding:16px;margin:12px 0;line-height:1.6;overflow:auto}.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}button{padding:11px 13px;border-radius:12px;border:0;font-weight:bold;cursor:pointer}.voice{background:#7c3aed;color:#fff}.doom{background:#111;color:#22c55e;border:1px solid #22c55e}.sfx{background:#0891b2;color:#fff}.yes{background:#22c55e}.no{background:#e11d48;color:#fff}table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #444;padding:8px;text-align:left}th{background:#7c3aed}.allowed{color:#22c55e;font-weight:bold}.banned{color:#ef4444;font-weight:bold}.muslim{color:#f59e0b;font-weight:bold}.warn{background:#fef3c7;color:#111;padding:14px;border-radius:12px;line-height:1.7}input,select{padding:10px;border-radius:10px;border:0;width:100%;margin:6px 0}.small{font-size:12px;opacity:.8}</style>
+</head><body>
+<header><h1>📊 TABLE HISTORIES PER YEAR</h1><p>Polygamy vs Monogamy • No Marriage / Marriage / Divorce • Population 2000-2026 • Dating Apps Authors • Poly Single Safe vs Lokohan Mono</p></header>
+<div class="wrap">
+
+<div class="card" style="text-align:center"><h2>🎤 AI MIXED ASIAN + DR. DOOM VOICES + SFX + MUSIC</h2>
+<div class="row">
+<button class="voice" onclick="playAsian()">🎤 ASIAN VOICE - Explain Table</button>
+<button class="doom" onclick="playDoom()">🦹‍♂️ DR. DOOM VOICE - Doom Explains</button>
+<button class="voice" onclick="playMixed()">🔀 MIXED ASIAN + DOOM</button>
+<button class="sfx" onclick="sfx('coin')">🔊 SFX COIN</button>
+<button class="sfx" onclick="sfx('warn')">⚠️ SFX WARNING</button>
+<button class="sfx" onclick="sfx('win')">🎵 SFX WIN</button>
+</div><p class="small">Music related: Search Spotify/YouTube - "Asian History Documentary Music" + "Dr Doom Epic Theme" + "Poly Chill Love Playlist" + "Online Dating Safety Music"</p></div>
+
+<div class="card"><h2>🔍 FILTER - Piliin Year at Country</h2>
+<label>Year 2000-2026: <b id="yearLabel">2026</b></label>
+<input type="range" id="yearRange" min="2000" max="2026" value="2026" oninput="updateYear()">
+<select id="filterType" onchange="renderCountries()">
+<option value="all">All Countries</option>
+<option value="allowed">Allowed Polygamy</option>
+<option value="muslim">Muslims Only</option>
+<option value="banned">Not Allowed / Monogamy Only</option>
+</select>
+<input id="searchCountry" placeholder="Search country... Philippines, Saudi, USA, Japan" oninput="renderCountries()">
+<div id="yearInfo"></div>
+</div>
+
+<div class="card"><h2>🌍 TABLE 1: COUNTRIES - ALLOWED OR NOT ALLOWED POLYGAMY vs MONOGAMY</h2>
+<table><thead><tr><th>Country</th><th>Polygamy</th><th>Monogamy</th><th>Marriage</th><th>Divorce</th><th>No Marriage / Live-in</th></tr></thead><tbody id="countryTable"></tbody></table>
+<p class="small">Note: Law summary lang ito, hindi legal advice. Nagbabago batas per year, check official law ng country.</p></div>
+
+<div class="card"><h2>👥 TABLE 2: POPULATION PER YEAR 2000-2026 + ESTIMATED MARRIAGES / DIVORCES / NO MARRIAGE</h2>
+<p class="small">Population = UN estimate. Marriages/Divorces/No Marriage = estimated global range lang, hindi exact count ng buong mundo, kasi iba-iba report per country.</p>
+<table><thead><tr><th>Year</th><th>World Population</th><th>Est. Marriages / Year</th><th>Est. Divorces / Year</th><th>Est. Adults No Marriage</th><th>History Note</th></tr></thead><tbody id="popTable"></tbody></table></div>
+
+<div class="card"><h2>📱 TABLE 3: SINO AUTHOR / NAG-IMBENTO NG ONLINE DATING APPS?</h2>
+<table><thead><tr><th>App</th><th>Year</th><th>Author / Founder</th><th>Type</th><th>Single Safe?</th></tr></thead><tbody>
+<tr><td>Match.com</td><td>1995</td><td>Gary Kremen</td><td>Monogamy dating website</td><td>Depende, verify muna</td></tr>
+<tr><td>eHarmony</td><td>2000</td><td>Neil Clark Warren</td><td>Serious marriage dating</td><td>Depende</td></tr>
+<tr><td>OkCupid</td><td>2004</td><td>Chris Coyne, Christian Rudder, Sam Yagan, Max Krohn</td><td>Questions match, may non-monogamy filter</td><td>May filter, verify</td></tr>
+<tr><td>Grindr</td><td>2009</td><td>Joel Simkhai</td><td>Location dating</td><td>Ingat, verify</td></tr>
+<tr><td>Tinder</td><td>2012</td><td>Sean Rad, Justin Mateen, Whitney Wolfe, Jonathan Badeen</td><td>Swipe mono / casual</td><td>Maraming lokohan, ingat</td></tr>
+<tr><td>Hinge</td><td>2012</td><td>Justin McLeod</td><td>Serious dating</td><td>Depende</td></tr>
+<tr><td>Bumble</td><td>2014</td><td>Whitney Wolfe Herd</td><td>Women first message</td><td>Depende</td></tr>
+<tr><td>Feeld (3nder)</td><td>2014</td><td>Dimo Trifonov, Ana Kirova</td><td><b>Polyamory / Ethical Non-Monogamy</b></td><td><b>Single safe lang dapat, consent lahat</b></td></tr>
+</tbody></table>
+<div class="row"><button class="voice" onclick="speak('Feeld, 2014, Dimo Trifonov. Para sa polyamory at ethical non-monogamy. Single safe lang, consent lahat.','en-US',1,1.2)">🎤 ASIAN VOICE - FEELD</button><button class="doom" onclick="speak('Tinder, 2012, Sean Rad. Doom warns you. Maraming lokohan diyan. Mag-ingat ka.','en-US',0.85,0.4)">🦹‍♂️ DOOM - TINDER WARNING</button></div></div>
+
+<div class="card"><h2>💜 TABLE 4: POLYAMORY SINGLE SAFE LANG PWEDE vs LOKOHAN NA MONOGAMY DATING ONLINE</h2>
+<table><thead><tr><th>Topic</th><th>💜 Poly Single Safe - TAMA</th><th>💔 Lokohan Mono Online - MALI</th></tr></thead><tbody>
+<tr><td>Usapan</td><td>Lahat alam, lahat payag, consent</td><td>May tinatagong ex / third party</td></tr>
+<tr><td>Status</td><td>Single safe, walang sabit, 20+</td><td>May boyfriend/girlfriend pero naghahanap patago</td></tr>
+<tr><td>Ex vs Third Party</td><td>Hindi iniwan, hindi pinalitan, usap</td><td>Iwan si ex, focus sa bago, rebound</td></tr>
+<tr><td>Loyalty</td><td>Fair loyalty, marami friends, the more the merrier</td><td>Isa lang daw pero may iba pala</td></tr>
+<tr><td>Safe</td><td>Condom + test STD/HIV + honest</td><td>Walang protection, walang test, lokohan</td></tr>
+<tr><td>Result</td><td>Trust, tuloy, friends pa rin</td><td>Away, FO, sira tiwala</td></tr>
+</tbody></table></div>
+
+<div class="warn"><h2>⚠️ MAG-INGAT KA LODI - ONLINE DATING DANGERS</h2>
+<b>1. SCAM:</b> Hihingi ng pera, GCash, load, crypto, "emergency" — <b>wag magpadala.</b> Block agad.<br>
+<b>2. CATFISHING:</b> Fake picture, fake pangalan, ayaw mag-video call — <b>video call muna, verify ID picture hindi hihingin, wag mag-send ng private photos.</b><br>
+<b>3. MAMAMATAY TAO / DANGEROUS MEETUP:</b> Gusto makipagkita sa madilim, private, walang tao — <b>public place lang, daytime, may kasama kang kaibigan na nakakaalam, share location, wag sumakay sa kotse ng hindi mo kilala.</b><br>
+<b>4. SEX WORK:</b> May nag-aalok ng bayad kapalit ng sex — <b>hindi ito poly, hindi ito single safe.</b> Delikado sa batas, scam, at sakit. Wag tanggapin, block.<br>
+<b>5. EX vs THIRD PARTY TRAP:</b> Ex na hindi naka-move on, third party na gusto iwan si ex — <b>linawin usapan, wag maging rebound.</b><br><br>
+<b>SAFE RULES:</b> Single safe lang, 20+, honest, consent lahat, condom + test, public meetup, wag magpadala pera, wag mag-send private photos.
+<div class="row"><button class="voice" onclick="speak('Mag-ingat ka. Scam, catfishing, dangerous meetup, sex work. Wag magpadala ng pera. Public place lang makipagkita. Single safe lang.','fil-PH',1,1.1)">🎤 ASIAN WARNING VOICE</button><button class="doom" onclick="speak('Doom warns you. Scammers and catfish are enemies. Do not send money. Meet in public only. Doom commands you to stay safe.','en-US',0.85,0.4)">🦹‍♂️ DOOM WARNING</button></div></div>
+
+</div>
+<script>
+let countries=[
+{name:"Philippines",poly:"muslim",polyTxt:"Muslims Only",mono:"Yes - Family Code",marriage:"Legal 18+",divorce:"Illegal except Muslims",noMarriage:"Live-in common"},
+{name:"Saudi Arabia",poly:"allowed",polyTxt:"Allowed up to 4 wives",mono:"Allowed",marriage:"Legal",divorce:"Legal",noMarriage:"Not recognized"},
+{name:"UAE",poly:"allowed",polyTxt:"Allowed up to 4",mono:"Allowed",marriage:"Legal",divorce:"Legal",noMarriage:"Not recognized"},
+{name:"Egypt",poly:"allowed",polyTxt:"Allowed",mono:"Allowed",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Indonesia",poly:"allowed",polyTxt:"Allowed with court",mono:"Default",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Malaysia",poly:"muslim",polyTxt:"Muslims Only",mono:"Yes for non-Muslim",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Singapore",poly:"muslim",polyTxt:"Muslims Only",mono:"Yes for others",marriage:"Legal",divorce:"Legal",noMarriage:"Allowed live-in"},
+{name:"India",poly:"muslim",polyTxt:"Muslims Only",mono:"Yes for Hindus etc",marriage:"Legal",divorce:"Legal",noMarriage:"Live-in recognized"},
+{name:"Pakistan",poly:"allowed",polyTxt:"Allowed Muslims",mono:"Allowed",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Nigeria",poly:"allowed",polyTxt:"Allowed customary/Muslim",mono:"Allowed civil",marriage:"Legal",divorce:"Legal",noMarriage:"Common"},
+{name:"Kenya",poly:"allowed",polyTxt:"Allowed 2014 law",mono:"Allowed",marriage:"Legal",divorce:"Legal",noMarriage:"Common"},
+{name:"USA",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Common live-in"},
+{name:"Japan",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Common"},
+{name:"South Korea",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Increasing"},
+{name:"China",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Thailand",poly:"banned",polyTxt:"Not Allowed legally",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Common"},
+{name:"Vietnam",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"UK",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Common"},
+{name:"France",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"PACS / live-in"},
+{name:"Australia",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"De facto common"},
+{name:"Tunisia",poly:"banned",polyTxt:"Banned since 1956",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+{name:"Turkey",poly:"banned",polyTxt:"Not Allowed",mono:"Yes Only",marriage:"Legal",divorce:"Legal",noMarriage:"Limited"},
+];
+function renderCountries(){
+let f=document.getElementById('filterType').value;
+let q=document.getElementById('searchCountry').value.toLowerCase();
+let rows=countries.filter(c=>(f==='all'||c.poly===f)&&c.name.toLowerCase().includes(q));
+document.getElementById('countryTable').innerHTML=rows.map(c=>`<tr><td><b>${c.name}</b></td><td class="${c.poly==='allowed'?'allowed':c.poly==='muslim'?'muslim':'banned'}">${c.polyTxt}</td><td>${c.mono}</td><td>${c.marriage}</td><td>${c.divorce}</td><td>${c.noMarriage}</td></tr>`).join('');
+}
+// Population 2000-2026 - UN estimates rounded
+let popData=[
+[2000,6.17,"~40-45M","~12-15M","~35% adults","6 billion era, Match.com"],
+[2001,6.25,"~40M","~12M","~35%","OkCupid soon"],
+[2002,6.33,"~40M","~12M","~35%",""],
+[2003,6.42,"~41M","~12M","~36%","Plenty of Fish 2003"],
+[2004,6.50,"~41M","~13M","~36%","OkCupid 2004"],
+[2005,6.59,"~42M","~13M","~36%",""],
+[2006,6.67,"~42M","~13M","~37%","Badoo 2006"],
+[2007,6.76,"~42M","~13M","~37%",""],
+[2008,6.84,"~43M","~13M","~37%",""],
+[2009,6.93,"~43M","~13M","~38%","Grindr 2009"],
+[2010,7.02,"~44M","~14M","~38%","7 billion milestone"],
+[2011,7.11,"~44M","~14M","~38%",""],
+[2012,7.20,"~45M","~14M","~39%","Tinder + Hinge 2012"],
+[2013,7.29,"~45M","~14M","~39%",""],
+[2014,7.38,"~45M","~14M","~40%","Bumble + Feeld 2014 Poly app"],
+[2015,7.47,"~46M","~15M","~40%",""],
+[2016,7.56,"~46M","~15M","~41%","Feeld renamed"],
+[2017,7.65,"~46M","~15M","~41%",""],
+[2018,7.73,"~47M","~15M","~42%",""],
+[2019,7.81,"~47M","~15M","~42%","Pre-COVID"],
+[2020,7.89,"~38M COVID drop","~13M","~43%","COVID lockdown, online dating boom"],
+[2021,7.95,"~42M","~14M","~43%","Bumble IPO"],
+[2022,8.02,"~44M","~15M","~44%","8 billion milestone"],
+[2023,8.09,"~45M","~15M","~44%",""],
+[2024,8.16,"~45M","~15M","~45%",""],
+[2025,8.23,"~45M est","~15M est","~45% est",""],
+[2026,8.30,"~45M est","~15M est","~46% est","Now - Dec 2026"],
+];
+function renderPop(){
+document.getElementById('popTable').innerHTML=popData.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]} billion</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join('');
+}
+function updateYear(){
+let y=+document.getElementById('yearRange').value;
+document.getElementById('yearLabel').innerText=y;
+let row=popData.find(r=>r[0]===y);
+document.getElementById('yearInfo').innerHTML=`<div class="warn"><b>Year ${y}:</b> Population ${row[1]} billion | Marriages est ${row[2]} | Divorces est ${row[3]} | No Marriage ${row[4]}<br>History: ${row[5]||'Walang major app launch'}</div>`;
+sfx('coin');
+}
+renderCountries();renderPop();updateYear();
+
+let ctx=null;function stopAll(){speechSynthesis.cancel();if(ctx)ctx.close();ctx=null;}
+function speak(t,lang='en-US',rate=1,pitch=1){stopAll();let u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=rate;u.pitch=pitch;speechSynthesis.speak(u);}
+function playAsian(){let y=document.getElementById('yearRange').value;let row=popData.find(r=>r[0]==y);speak(`Hello! Asian voice here. Year ${y}, world population ${row[1]} billion. Polygamy allowed in some countries, not allowed in most. Philippines, Muslims only. Polyamory single safe lang, consent lahat. Mag-ingat sa scam at catfishing.`,'en-US',1,1.2);sfx('win');}
+function playDoom(){speak('I am Doctor Doom! Ruler of Latveria! Doom has studied your table. Polygamy, monogamy, marriages, divorces. Doom commands you: single safe only, no cheating, no scam. Doom is watching.','en-US',0.85,0.4);sfx('boom');}
+function playMixed(){playAsian();setTimeout(()=>playDoom(),3500);}
+function sfx(t){stopAll();ctx=new (window.AudioContext||window.webkitAudioContext)();let tm=ctx.currentTime;function beep(f,d,w,g=0.2){let o=ctx.createOscillator(),ga=ctx.createGain();o.connect(ga);ga.connect(ctx.destination);o.frequency.value=f;ga.gain.setValueAtTime(g,tm+w);ga.gain.exponentialRampToValueAtTime(0.01,tm+w+d);o.start(tm+w);o.stop(tm+w+d);}if(t==='coin'){beep(1000,0.1,0);beep(1500,0.2,0.1);}if(t==='win'){beep(523,0.2,0);beep(659,0.2,0.2);beep(784,0.4,0.4);}if(t==='warn'){beep(880,0.2,0,0.3);beep(880,0.2,0.3,0.3);}if(t==='boom'){beep(60,0.8,0,0.5);}}
+</script></body></html>
